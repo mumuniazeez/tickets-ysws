@@ -36,8 +36,7 @@ const faqs = [
     question: "When does it end?",
     // Previous copy, for when Tickets goes live:
     // "Tickets is active today and running through the current season. RSVP early to ensure your grant allocation, and check our Slack channel for the final curtain call announcement."
-    answer:
-      "January 04, 2027, but this could be reduced based on this program performance.",
+    answer: "December 17, 2026",
   },
   {
     question: "Who runs this?",
